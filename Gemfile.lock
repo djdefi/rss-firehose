@@ -15,8 +15,8 @@ GEM
     multi_xml (0.9.1)
       bigdecimal (>= 3.1, < 5)
     prism (1.9.0)
-    rexml (3.4.4)
-    rss (0.3.3)
+    rexml (3.4.7)
+    rss (0.3.4)
       rexml
 
 PLATFORMS
